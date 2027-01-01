@@ -1,0 +1,94 @@
+﻿{
+    "scope":  "QC diagnostic publication; no deployment or remote requests",
+    "endpoint":  "/api/sync/status",
+    "python":  {
+                   "passed":  88,
+                   "failures":  0,
+                   "executed":  88
+               },
+    "backend":  {
+                    "discovered":  29,
+                    "suites":  [
+                                   {
+                                       "suite":  "py.edu.facitec.pinv01_267.pinv01_267_ws.CommunicationContractTest",
+                                       "tests":  2,
+                                       "skipped":  2,
+                                       "failures":  0,
+                                       "errors":  0
+                                   },
+                                   {
+                                       "suite":  "py.edu.facitec.pinv01_267.pinv01_267_ws.EnglishSchemaMigrationTest",
+                                       "tests":  2,
+                                       "skipped":  2,
+                                       "failures":  0,
+                                       "errors":  0
+                                   },
+                                   {
+                                       "suite":  "py.edu.facitec.pinv01_267.pinv01_267_ws.JsonContractTest",
+                                       "tests":  3,
+                                       "skipped":  0,
+                                       "failures":  0,
+                                       "errors":  0
+                                   },
+                                   {
+                                       "suite":  "py.edu.facitec.pinv01_267.pinv01_267_ws.PartialReadingIntegrationTest",
+                                       "tests":  9,
+                                       "skipped":  9,
+                                       "failures":  0,
+                                       "errors":  0
+                                   },
+                                   {
+                                       "suite":  "py.edu.facitec.pinv01_267.pinv01_267_ws.Pinv01_267WsApplicationTests",
+                                       "tests":  1,
+                                       "skipped":  1,
+                                       "failures":  0,
+                                       "errors":  0
+                                   },
+                                   {
+                                       "suite":  "py.edu.facitec.pinv01_267.pinv01_267_ws.PublicApiExposureTest",
+                                       "tests":  4,
+                                       "skipped":  4,
+                                       "failures":  0,
+                                       "errors":  0
+                                   },
+                                   {
+                                       "suite":  "py.edu.facitec.pinv01_267.pinv01_267_ws.QualityDiagnosticContractTest",
+                                       "tests":  2,
+                                       "skipped":  0,
+                                       "failures":  0,
+                                       "errors":  0
+                                   },
+                                   {
+                                       "suite":  "py.edu.facitec.pinv01_267.pinv01_267_ws.QualityDiagnosticIntegrationTest",
+                                       "tests":  6,
+                                       "skipped":  0,
+                                       "failures":  0,
+                                       "errors":  0
+                                   }
+                               ],
+                    "errors":  0,
+                    "skipped":  18,
+                    "failures":  0,
+                    "executed":  11
+                },
+    "postgres_migration":  {
+                               "uniqueness_enforced":  true,
+                               "repeatable":  true,
+                               "preserves_existing_row":  true
+                           },
+    "live_m2_m3":  {
+                       "local_readings_preserved":  4,
+                       "duplicate_retry_created_extra_row":  false,
+                       "diagnostic_events_persisted":  2,
+                       "remote_measurements_inserted":  0,
+                       "quality_rows_preserved":  4
+                   },
+    "local_only":  true,
+    "disposable_postgres_stopped":  true,
+    "limitations":  [
+                        "Windows and experimental automatic publication remains disabled",
+                        "No physical Raspberry Pi timing or endurance test",
+                        "Existing backend requires the supplied SQL migration before upgrade",
+                        "A permanently rejected oldest diagnostic event can delay later diagnostics; measurement sync stays independent"
+                    ]
+}

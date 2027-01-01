@@ -1,0 +1,138 @@
+{
+  "enabled": true,
+  "threshold_status": "provisional_functional_testing_not_metrologically_validated",
+  "max_history_points": 4096,
+  "log_repeat_seconds": 300,
+  "parameters": {
+    "ph": {
+      "unit": "pH",
+      "max_gap_seconds": 2,
+      "gross_range": {
+        "enabled": true,
+        "instrument_span": [
+          0,
+          14
+        ],
+        "plausibility_span": [
+          4,
+          10
+        ]
+      },
+      "spike": {
+        "enabled": true,
+        "suspect_threshold": 0.5,
+        "fail_threshold": 1.5
+      },
+      "flat_line": {
+        "enabled": true,
+        "tolerance": 0.01,
+        "suspect_seconds": 3,
+        "fail_seconds": 5
+      }
+    },
+    "ec": {
+      "unit": "uS/cm",
+      "max_gap_seconds": 2,
+      "gross_range": {
+        "enabled": true,
+        "instrument_span": [
+          5,
+          200000
+        ],
+        "plausibility_span": [
+          5,
+          5000
+        ]
+      },
+      "spike": {
+        "enabled": true,
+        "suspect_threshold": 100,
+        "fail_threshold": 500
+      },
+      "flat_line": {
+        "enabled": true,
+        "tolerance": 0.5,
+        "suspect_seconds": 3,
+        "fail_seconds": 5
+      }
+    },
+    "do": {
+      "unit": "mg/L",
+      "max_gap_seconds": 2,
+      "gross_range": {
+        "enabled": true,
+        "instrument_span": [
+          0,
+          50
+        ],
+        "plausibility_span": [
+          0,
+          25
+        ]
+      },
+      "spike": {
+        "enabled": true,
+        "suspect_threshold": 1,
+        "fail_threshold": 3
+      },
+      "flat_line": {
+        "enabled": true,
+        "tolerance": 0.01,
+        "suspect_seconds": 3,
+        "fail_seconds": 5
+      }
+    },
+    "temp": {
+      "unit": "degC",
+      "max_gap_seconds": 2,
+      "gross_range": {
+        "enabled": true,
+        "instrument_span": [
+          -50,
+          200
+        ],
+        "plausibility_span": [
+          0,
+          50
+        ]
+      },
+      "spike": {
+        "enabled": true,
+        "suspect_threshold": 1,
+        "fail_threshold": 3
+      },
+      "flat_line": {
+        "enabled": true,
+        "tolerance": 0.01,
+        "suspect_seconds": 3,
+        "fail_seconds": 5
+      }
+    },
+    "turb": {
+      "unit": "V",
+      "max_gap_seconds": 2,
+      "gross_range": {
+        "enabled": true,
+        "instrument_span": [
+          0,
+          4.5
+        ],
+        "plausibility_span": [
+          0,
+          4.5
+        ]
+      },
+      "spike": {
+        "enabled": true,
+        "suspect_threshold": 0.05,
+        "fail_threshold": 0.2
+      },
+      "flat_line": {
+        "enabled": true,
+        "tolerance": 0.0005,
+        "suspect_seconds": 3,
+        "fail_seconds": 5
+      }
+    }
+  }
+}
